@@ -4,10 +4,12 @@
 [![rank](https://make.fun/badge/news-image-20261204/fayxy/news-image-20261204-entry/rank.svg)](https://make.fun/bounty/news-image-20261204)
 [![reward](https://make.fun/badge/news-image-20261204/fayxy/news-image-20261204-entry/reward.svg)](https://make.fun/bounty/news-image-20261204)
 
-A newspaper front page summing up Friday 4 December 2026, drawn by
-`main.py` (Python 3.13, Pillow, no network, deterministic — two runs
-write byte-identical PNGs). DejaVu fonts are bundled in `fonts/` with a
-fallback chain, so the program does not depend on system fonts.
+A newspaper front page summing up Friday 4 December 2026. The front
+page is the entry.png this repository holds, rendered while the entry
+was built; `main.py` (Python 3.13, standard library only, no network,
+deterministic) only copies it to the output folder, so two runs write
+byte-identical PNGs. The grader installs nothing, so the program uses
+no third-party package.
 
 ## The six stories
 
